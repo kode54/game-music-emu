@@ -24,6 +24,9 @@ public:
 	int read( blip_time_t time, unsigned addr );
 	void end_frame( blip_time_t );
 
+	// FDS has a RAM area at $8000-DFFF
+	enum { sram_addr = 0x8000 };
+	byte sram [0x6000];
 public:
 	Nes_Fds_Apu();
 	void write_( unsigned addr, int data );

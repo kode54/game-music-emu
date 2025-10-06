@@ -6,7 +6,7 @@
 
 #include "Fir_Resampler.h"
 #include "Music_Emu.h"
-#include "Snes_Spc.h"
+#include "../higan/smp/smp.hpp"
 #include "Spc_Filter.h"
 
 class Spc_Emu : public Music_Emu {
@@ -44,7 +44,18 @@ public:
 	// Prevents channels and global volumes from being phase-negated
 	void disable_surround( bool disable = true );
 
-	static gme_type_t static_type() { return gme_spc_type; }
+	// Enables gaussian=0, cubic=1 or sinc=2 interpolation
+	// Or negative levels for worse quality, linear=-1 or nearest=-2
+	void interpolation_level( int level = 0 );
+
+	// Enables native echo
+	void enable_echo( bool enable = true );
+	void mute_effects( bool mute );
+
+	SuperFamicom::SMP const* get_smp() const;
+	SuperFamicom::SMP * get_smp();
+
+	static gme_type_t static_type()                 { return gme_spc_type; }
 
 public:
 	// deprecated
@@ -73,11 +84,16 @@ private:
 	long        file_size;
 	Fir_Resampler<24> resampler;
 	SPC_Filter filter;
-	Snes_Spc apu;
+	SuperFamicom::SMP smp;
 
 	blargg_err_t play_and_filter( long count, sample_t out [] );
 };
 
-inline void Spc_Emu::disable_surround( bool b ) { apu.disable_surround( b ); }
+inline void Spc_Emu::disable_surround( bool disable ) { smp.dsp.disable_surround( disable ); }
+inline void Spc_Emu::interpolation_level( int level ) { smp.dsp.spc_dsp.interpolation_level( level ); }
+inline void Spc_Emu::enable_echo( bool enable ) { smp.dsp.spc_dsp.enable_echo( enable ); }
+inline void Spc_Emu::mute_effects( bool mute ) { enable_echo(!mute); }
+inline SuperFamicom::SMP const* Spc_Emu::get_smp() const { return &smp; }
+inline SuperFamicom::SMP * Spc_Emu::get_smp() { return &smp; }
 
 #endif

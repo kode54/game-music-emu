@@ -29,20 +29,22 @@ Spc_Emu::Spc_Emu()
 {
 	set_type( gme_spc_type );
 
-	static const char* const names [Snes_Spc::voice_count] = {
+	static const char* const names [SuperFamicom::SPC_DSP::voice_count] = {
 		"DSP 1", "DSP 2", "DSP 3", "DSP 4", "DSP 5", "DSP 6", "DSP 7", "DSP 8"
 	};
 	set_voice_names( names );
 
 	set_gain( 1.4 );
+
+	enable_echo( true );
 }
 
 Spc_Emu::~Spc_Emu() { }
 
 // Track info
 
-static long const spc_size = Snes_Spc::spc_file_size;
-static long const head_size = Spc_Emu::header_size;
+long const spc_size = 0x10200;
+long const head_size = Spc_Emu::header_size;
 
 byte const* Spc_Emu::trailer() const { return &file_data [min( file_size, spc_size )]; }
 
@@ -69,6 +71,7 @@ static void get_spc_xid6( byte const* begin, long size, track_info_t* out )
 	char copyright [256 + 5];
 	int copyright_len = 0;
 	int const year_len = 5;
+	int disc = 0, track = 0;
 
 	while ( end - in >= 4 )
 	{
@@ -93,6 +96,9 @@ static void get_spc_xid6( byte const* begin, long size, track_info_t* out )
 			case 0x03: field = out->author;  break;
 			case 0x04: field = out->dumper;  break;
 			case 0x07: field = out->comment; break;
+			case 0x10: field = out->ost;     break;
+			case 0x11: disc = data;          break;
+			case 0x12: track = data;         break;
 			case 0x14: year = data;          break;
 
 			//case 0x30: // intro length
@@ -112,6 +118,14 @@ static void get_spc_xid6( byte const* begin, long size, track_info_t* out )
 				}
 				break;
 			*/
+
+			case 0x33:
+				check( len == 4 );
+				if ( len >= 4 )
+				{
+					out->fade_length = get_le32( in ) / 64;
+				}
+				break;
 
 			case 0x13:
 				copyright_len = min( len, (int) sizeof copyright - year_len );
@@ -160,6 +174,26 @@ static void get_spc_xid6( byte const* begin, long size, track_info_t* out )
 	}
 	if ( copyright_len )
 		Gme_File::copy_field_( out->copyright, p, copyright_len );
+
+	if ( disc > 0 && disc <= 9 )
+	{
+		out->disc [0] = disc + '0';
+		out->disc [1] = 0;
+	}
+
+	if ( track > 255 && track < ( ( 100 << 8 ) - 1 ) )
+	{
+		char* p = &copyright [3];
+		*p = 0;
+		if ( track & 255 ) *--p = char (track & 255);
+		track >>= 8;
+		for ( int n = 2; n-- && track; )
+		{
+			*--p = char (track % 10 + '0');
+			track /= 10;
+		}
+		memcpy( out->track, p, &copyright [4] - p );
+	}
 
 	check( in == end );
 }
@@ -231,7 +265,7 @@ struct Spc_File : Gme_Info_
 	blargg_err_t load_( Data_Reader& in )
 	{
 		long file_size = in.remain();
-		if ( file_size < Snes_Spc::spc_min_file_size )
+		if ( file_size < 0x10180 )
 			return gme_wrong_file_type;
 		RETURN_ERR( in.read( &header, head_size ) );
 		RETURN_ERR( check_spc_header( header.tag ) );
@@ -263,7 +297,7 @@ extern gme_type_t const gme_spc_type = &gme_spc_type_;
 
 blargg_err_t Spc_Emu::set_sample_rate_( long sample_rate )
 {
-	RETURN_ERR( apu.init() );
+	smp.power();
 	enable_accuracy( false );
 	if ( sample_rate != native_sample_rate )
 	{
@@ -277,17 +311,19 @@ void Spc_Emu::enable_accuracy_( bool b )
 {
 	Music_Emu::enable_accuracy_( b );
 	filter.enable( b );
+	if ( b ) enable_echo();
 }
 
 void Spc_Emu::mute_voices_( int m )
 {
 	Music_Emu::mute_voices_( m );
-	apu.mute_voices( m );
+	for ( int i = 0, j = 1; i < SuperFamicom::SPC_DSP::voice_count; ++i, j <<= 1 )
+		smp.dsp.channel_enable( i, !( m & j ) );
 }
 
 void Spc_Emu::disable_echo_( bool disable )
 {
-	apu.disable_echo( disable );
+	smp.dsp.spc_dsp.enable_echo( !disable );
 }
 
 blargg_err_t Spc_Emu::load_mem_( byte const* in, long size )
@@ -295,8 +331,8 @@ blargg_err_t Spc_Emu::load_mem_( byte const* in, long size )
 	blaarg_static_assert( offsetof (header_t,unused2 [46]) == header_size, "SPC Header layout incorrect!" );
 	file_data = in;
 	file_size = size;
-	set_voice_count( Snes_Spc::voice_count );
-	if ( size < Snes_Spc::spc_min_file_size )
+	set_voice_count( SuperFamicom::SPC_DSP::voice_count ); 
+	if ( size < 0x10180 )
 		return gme_wrong_file_type;
 	return check_spc_header( in );
 }
@@ -305,7 +341,7 @@ blargg_err_t Spc_Emu::load_mem_( byte const* in, long size )
 
 void Spc_Emu::set_tempo_( double t )
 {
-	apu.set_tempo( (int) (t * apu.tempo_unit) );
+	smp.set_tempo( t );
 }
 
 blargg_err_t Spc_Emu::start_track_( int track )
@@ -313,9 +349,55 @@ blargg_err_t Spc_Emu::start_track_( int track )
 	RETURN_ERR( Music_Emu::start_track_( track ) );
 	resampler.clear();
 	filter.clear();
-	RETURN_ERR( apu.load_spc( file_data, file_size ) );
+	smp.reset();
+	const byte * ptr = file_data;
+
+	Spc_Emu::header_t & header = *(Spc_Emu::header_t*)ptr;
+	ptr += sizeof(header);
+
+	smp.regs.pc = header.pc[0] + header.pc[1] * 0x100;
+	smp.regs.a = header.a;
+	smp.regs.x = header.x;
+	smp.regs.y = header.y;
+	smp.regs.p = header.psw;
+	smp.regs.s = header.sp;
+
+	memcpy( smp.apuram, ptr, sizeof smp.apuram );
+
+	// clear input ports that contain out port data from dump
+	memset( smp.apuram + 0xF4, 0, 4 );
+	memcpy( smp.sfm_last, ptr + 0xF4, 4 );
+
+	static const uint8_t regs_to_copy[][2] = {
+		{0xFC,0xFF}, {0xFB,0xFF}, {0xFA,0xFF}, {0xF9,0xFF},
+		{0xF8,0xFF}, {0xF2,0xFF}, {0xF1,0x87}
+	};
+
+	for (auto n : regs_to_copy)
+		smp.op_buswrite( n[0], ptr[ n[0] ] & n[1] );
+
+	smp.timer0.stage3_ticks = ptr[ 0xFD ] & 0x0F;
+	smp.timer1.stage3_ticks = ptr[ 0xFE ] & 0x0F;
+	smp.timer2.stage3_ticks = ptr[ 0xFF ] & 0x0F;
+	ptr += sizeof smp.apuram;
+
+	smp.dsp.spc_dsp.load( ptr );
+
+#if 1
+	// clear fake echo ram
+	memset( &smp.dsp.spc_dsp.m.echo_ram, 0xFF, sizeof smp.dsp.spc_dsp.m.echo_ram );
+#else	
+	if ( !(smp.dsp.read( SuperFamicom::SPC_DSP::r_flg ) & 0x20) )
+	{
+		// if echo enabled, clear echo buffer
+		int addr = 0x100 * smp.dsp.read( SuperFamicom::SPC_DSP::r_esa );
+		int end  = addr + 0x800 * (smp.dsp.read( SuperFamicom::SPC_DSP::r_edl ) & 0x0F);
+		if ( end > 0x10000 )
+			end = 0x10000;
+		memset( &smp.apuram [addr], 0xFF, end - addr );
+	}
+#endif
 	filter.set_gain( (int) (gain() * SPC_Filter::gain_unit) );
-	apu.clear_echo();
 	track_info_t spc_info;
 	RETURN_ERR( track_info_( &spc_info, track ) );
 
@@ -327,7 +409,7 @@ blargg_err_t Spc_Emu::start_track_( int track )
 
 blargg_err_t Spc_Emu::play_and_filter( long count, sample_t out [] )
 {
-	RETURN_ERR( apu.play( count, out ) );
+	smp.render( out, count );
 	filter.run( out, count );
 	return 0;
 }
@@ -344,14 +426,19 @@ blargg_err_t Spc_Emu::skip_( long count )
 
 	if ( count > 0 )
 	{
-		RETURN_ERR( apu.skip( count ) );
+		smp.skip( count );
 		filter.clear();
 	}
 
 	// eliminate pop due to resampler
-	const int resampler_latency = 64;
-	sample_t buf [resampler_latency];
-	return play_( resampler_latency, buf );
+	if ( sample_rate() != native_sample_rate )
+	{
+		const int resampler_latency = 64;
+		sample_t buf [resampler_latency];
+		return play_( resampler_latency, buf );
+	}
+
+	return 0;
 }
 
 blargg_err_t Spc_Emu::play_( long count, sample_t* out )

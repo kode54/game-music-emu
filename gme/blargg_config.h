@@ -33,6 +33,8 @@
 //#define BLARGG_BIG_ENDIAN 1
 //#define BLARGG_LITTLE_ENDIAN 1
 
+#define debug_printf(a, ...)
+
 // Use standard config.h if present
 #ifdef HAVE_CONFIG_H
 	#include "config.h"

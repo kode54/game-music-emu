@@ -187,6 +187,12 @@ endif()
 
 if(USE_GME_SPC)
     list(APPEND libgme_SRCS
+                ../higan/processor/spc700/spc700.cpp
+                ../higan/smp/memory.cpp
+                ../higan/smp/timing.cpp
+                ../higan/smp/smp.cpp
+                ../higan/dsp/dsp.cpp
+                ../higan/dsp/SPC_DSP.cpp
                 Snes_Spc.cpp
                 Snes_Spc.h
                 Spc_Cpu.cpp
@@ -197,6 +203,10 @@ if(USE_GME_SPC)
                 Spc_Emu.h
                 Spc_Filter.cpp
                 Spc_Filter.h
+                Bml_Parser.cpp
+                Bml_Parser.h
+                Spc_Sfm.cpp
+                Spc_Sfm.h
         )
     if(GME_SPC_ISOLATED_ECHO_BUFFER)
         add_definitions(-DSPC_ISOLATED_ECHO_BUFFER)

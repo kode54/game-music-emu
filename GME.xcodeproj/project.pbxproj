@@ -1,0 +1,938 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		17C8F1F40CBED286008D969D /* Ay_Apu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F18B0CBED286008D969D /* Ay_Apu.cpp */; };
+		17C8F1F50CBED286008D969D /* Ay_Apu.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F18C0CBED286008D969D /* Ay_Apu.h */; };
+		17C8F1F60CBED286008D969D /* Ay_Cpu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F18D0CBED286008D969D /* Ay_Cpu.cpp */; };
+		17C8F1F80CBED286008D969D /* Ay_Emu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F18F0CBED286008D969D /* Ay_Emu.cpp */; };
+		17C8F1F90CBED286008D969D /* Ay_Emu.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1900CBED286008D969D /* Ay_Emu.h */; };
+		17C8F1FA0CBED286008D969D /* blargg_common.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1910CBED286008D969D /* blargg_common.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		17C8F1FB0CBED286008D969D /* blargg_config.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1920CBED286008D969D /* blargg_config.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		17C8F1FC0CBED286008D969D /* blargg_endian.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1930CBED286008D969D /* blargg_endian.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		17C8F1FD0CBED286008D969D /* blargg_source.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1940CBED286008D969D /* blargg_source.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		17C8F1FE0CBED286008D969D /* Blip_Buffer.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1950CBED286008D969D /* Blip_Buffer.cpp */; };
+		17C8F1FF0CBED286008D969D /* Blip_Buffer.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1960CBED286008D969D /* Blip_Buffer.h */; };
+		17C8F2000CBED286008D969D /* Classic_Emu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1970CBED286008D969D /* Classic_Emu.cpp */; };
+		17C8F2010CBED286008D969D /* Classic_Emu.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1980CBED286008D969D /* Classic_Emu.h */; };
+		17C8F2020CBED286008D969D /* Data_Reader.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1990CBED286008D969D /* Data_Reader.cpp */; };
+		17C8F2030CBED286008D969D /* Data_Reader.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F19A0CBED286008D969D /* Data_Reader.h */; };
+		17C8F2040CBED286008D969D /* Dual_Resampler.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F19B0CBED286008D969D /* Dual_Resampler.cpp */; };
+		17C8F2050CBED286008D969D /* Dual_Resampler.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F19C0CBED286008D969D /* Dual_Resampler.h */; };
+		17C8F2060CBED286008D969D /* Effects_Buffer.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F19D0CBED286008D969D /* Effects_Buffer.cpp */; };
+		17C8F2070CBED286008D969D /* Effects_Buffer.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F19E0CBED286008D969D /* Effects_Buffer.h */; };
+		17C8F2080CBED286008D969D /* Fir_Resampler.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F19F0CBED286008D969D /* Fir_Resampler.cpp */; };
+		17C8F2090CBED286008D969D /* Fir_Resampler.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1A00CBED286008D969D /* Fir_Resampler.h */; };
+		17C8F20A0CBED286008D969D /* Gb_Apu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1A10CBED286008D969D /* Gb_Apu.cpp */; };
+		17C8F20B0CBED286008D969D /* Gb_Apu.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1A20CBED286008D969D /* Gb_Apu.h */; };
+		17C8F20D0CBED286008D969D /* Gb_Cpu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1A40CBED286008D969D /* Gb_Cpu.cpp */; };
+		17C8F20E0CBED286008D969D /* Gb_Cpu.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1A50CBED286008D969D /* Gb_Cpu.h */; };
+		17C8F20F0CBED286008D969D /* Gb_Oscs.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1A60CBED286008D969D /* Gb_Oscs.cpp */; };
+		17C8F2100CBED286008D969D /* Gb_Oscs.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1A70CBED286008D969D /* Gb_Oscs.h */; };
+		17C8F2110CBED286008D969D /* Gbs_Emu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1A80CBED286008D969D /* Gbs_Emu.cpp */; };
+		17C8F2120CBED286008D969D /* Gbs_Emu.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1A90CBED286008D969D /* Gbs_Emu.h */; };
+		17C8F2130CBED286008D969D /* Gme_File.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1AA0CBED286008D969D /* Gme_File.cpp */; };
+		17C8F2140CBED286008D969D /* Gme_File.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1AB0CBED286008D969D /* Gme_File.h */; };
+		17C8F2150CBED286008D969D /* gme.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1AC0CBED286008D969D /* gme.cpp */; };
+		17C8F2160CBED286008D969D /* gme.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1AD0CBED286008D969D /* gme.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		17C8F21A0CBED286008D969D /* Hes_Apu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1B10CBED286008D969D /* Hes_Apu.cpp */; };
+		17C8F21B0CBED286008D969D /* Hes_Apu.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1B20CBED286008D969D /* Hes_Apu.h */; };
+		17C8F21D0CBED286008D969D /* Hes_Cpu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1B40CBED286008D969D /* Hes_Cpu.cpp */; };
+		17C8F21E0CBED286008D969D /* Hes_Cpu.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1B50CBED286008D969D /* Hes_Cpu.h */; };
+		17C8F21F0CBED286008D969D /* Hes_Emu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1B60CBED286008D969D /* Hes_Emu.cpp */; };
+		17C8F2200CBED286008D969D /* Hes_Emu.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1B70CBED286008D969D /* Hes_Emu.h */; };
+		17C8F2210CBED286008D969D /* Kss_Cpu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1B80CBED286008D969D /* Kss_Cpu.cpp */; };
+		17C8F2230CBED286008D969D /* Kss_Emu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1BA0CBED286008D969D /* Kss_Emu.cpp */; };
+		17C8F2240CBED286008D969D /* Kss_Emu.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1BB0CBED286008D969D /* Kss_Emu.h */; };
+		17C8F2250CBED286008D969D /* Kss_Scc_Apu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1BC0CBED286008D969D /* Kss_Scc_Apu.cpp */; };
+		17C8F2260CBED286008D969D /* Kss_Scc_Apu.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1BD0CBED286008D969D /* Kss_Scc_Apu.h */; };
+		17C8F2280CBED286008D969D /* M3u_Playlist.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1BF0CBED286008D969D /* M3u_Playlist.cpp */; };
+		17C8F2290CBED286008D969D /* M3u_Playlist.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1C00CBED286008D969D /* M3u_Playlist.h */; };
+		17C8F22A0CBED286008D969D /* Multi_Buffer.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1C10CBED286008D969D /* Multi_Buffer.cpp */; };
+		17C8F22B0CBED286008D969D /* Multi_Buffer.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1C20CBED286008D969D /* Multi_Buffer.h */; };
+		17C8F22C0CBED286008D969D /* Music_Emu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1C30CBED286008D969D /* Music_Emu.cpp */; };
+		17C8F22D0CBED286008D969D /* Music_Emu.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1C40CBED286008D969D /* Music_Emu.h */; };
+		17C8F22E0CBED286008D969D /* Nes_Apu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1C50CBED286008D969D /* Nes_Apu.cpp */; };
+		17C8F22F0CBED286008D969D /* Nes_Apu.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1C60CBED286008D969D /* Nes_Apu.h */; };
+		17C8F2310CBED286008D969D /* Nes_Cpu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1C80CBED286008D969D /* Nes_Cpu.cpp */; };
+		17C8F2320CBED286008D969D /* Nes_Cpu.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1C90CBED286008D969D /* Nes_Cpu.h */; };
+		17C8F2330CBED286008D969D /* Nes_Fme7_Apu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1CA0CBED286008D969D /* Nes_Fme7_Apu.cpp */; };
+		17C8F2340CBED286008D969D /* Nes_Fme7_Apu.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1CB0CBED286008D969D /* Nes_Fme7_Apu.h */; };
+		17C8F2350CBED286008D969D /* Nes_Namco_Apu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1CC0CBED286008D969D /* Nes_Namco_Apu.cpp */; };
+		17C8F2360CBED286008D969D /* Nes_Namco_Apu.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1CD0CBED286008D969D /* Nes_Namco_Apu.h */; };
+		17C8F2370CBED286008D969D /* Nes_Oscs.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1CE0CBED286008D969D /* Nes_Oscs.cpp */; };
+		17C8F2380CBED286008D969D /* Nes_Oscs.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1CF0CBED286008D969D /* Nes_Oscs.h */; };
+		17C8F2390CBED286008D969D /* Nes_Vrc6_Apu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1D00CBED286008D969D /* Nes_Vrc6_Apu.cpp */; };
+		17C8F23A0CBED286008D969D /* Nes_Vrc6_Apu.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1D10CBED286008D969D /* Nes_Vrc6_Apu.h */; };
+		17C8F23B0CBED286008D969D /* Nsf_Emu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1D20CBED286008D969D /* Nsf_Emu.cpp */; };
+		17C8F23C0CBED286008D969D /* Nsf_Emu.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1D30CBED286008D969D /* Nsf_Emu.h */; };
+		17C8F23D0CBED286008D969D /* Nsfe_Emu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1D40CBED286008D969D /* Nsfe_Emu.cpp */; };
+		17C8F23E0CBED286008D969D /* Nsfe_Emu.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1D50CBED286008D969D /* Nsfe_Emu.h */; };
+		17C8F23F0CBED286008D969D /* Sap_Apu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1D60CBED286008D969D /* Sap_Apu.cpp */; };
+		17C8F2400CBED286008D969D /* Sap_Apu.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1D70CBED286008D969D /* Sap_Apu.h */; };
+		17C8F2420CBED286008D969D /* Sap_Cpu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1D90CBED286008D969D /* Sap_Cpu.cpp */; };
+		17C8F2440CBED286008D969D /* Sap_Emu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1DB0CBED286008D969D /* Sap_Emu.cpp */; };
+		17C8F2450CBED286008D969D /* Sap_Emu.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1DC0CBED286008D969D /* Sap_Emu.h */; };
+		17C8F2460CBED286008D969D /* Sms_Apu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1DD0CBED286008D969D /* Sms_Apu.cpp */; };
+		17C8F2470CBED286008D969D /* Sms_Apu.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1DE0CBED286008D969D /* Sms_Apu.h */; };
+		17C8F24F0CBED286008D969D /* Spc_Emu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 17C8F1E60CBED286008D969D /* Spc_Emu.cpp */; };
+		17C8F2500CBED286008D969D /* Spc_Emu.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C8F1E70CBED286008D969D /* Spc_Emu.h */; };
+		83489CBB2783015300BDCEA2 /* gme_types.h in Headers */ = {isa = PBXBuildFile; fileRef = 83489CB12783015200BDCEA2 /* gme_types.h */; };
+		83489CBC2783015300BDCEA2 /* nes_cpu_io.h in Headers */ = {isa = PBXBuildFile; fileRef = 83489CB22783015300BDCEA2 /* nes_cpu_io.h */; };
+		83489CBD2783015300BDCEA2 /* hes_cpu_io.h in Headers */ = {isa = PBXBuildFile; fileRef = 83489CB32783015300BDCEA2 /* hes_cpu_io.h */; };
+		83489CBF2783015300BDCEA2 /* Kss_Cpu.h in Headers */ = {isa = PBXBuildFile; fileRef = 83489CB52783015300BDCEA2 /* Kss_Cpu.h */; };
+		83489CC02783015300BDCEA2 /* Ay_Cpu.h in Headers */ = {isa = PBXBuildFile; fileRef = 83489CB62783015300BDCEA2 /* Ay_Cpu.h */; };
+		83489CC12783015300BDCEA2 /* Sms_Oscs.h in Headers */ = {isa = PBXBuildFile; fileRef = 83489CB72783015300BDCEA2 /* Sms_Oscs.h */; };
+		83489CC22783015300BDCEA2 /* sap_cpu_io.h in Headers */ = {isa = PBXBuildFile; fileRef = 83489CB82783015300BDCEA2 /* sap_cpu_io.h */; };
+		83489CC42783015300BDCEA2 /* Sap_Cpu.h in Headers */ = {isa = PBXBuildFile; fileRef = 83489CBA2783015300BDCEA2 /* Sap_Cpu.h */; };
+		83489CCB2783067500BDCEA2 /* Bml_Parser.h in Headers */ = {isa = PBXBuildFile; fileRef = 83489CC92783067500BDCEA2 /* Bml_Parser.h */; };
+		83489CCC2783067500BDCEA2 /* Bml_Parser.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 83489CCA2783067500BDCEA2 /* Bml_Parser.cpp */; };
+		83489CCF2783BA4D00BDCEA2 /* libz.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 83489CCE2783BA4D00BDCEA2 /* libz.tbd */; };
+		83489CD12783BF6D00BDCEA2 /* Nes_Mmc5_Apu.h in Headers */ = {isa = PBXBuildFile; fileRef = 83489CD02783BF6D00BDCEA2 /* Nes_Mmc5_Apu.h */; };
+		83489CD42783C83200BDCEA2 /* Nes_Fds_Apu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 83489CD22783C83200BDCEA2 /* Nes_Fds_Apu.cpp */; };
+		83489CD52783C83200BDCEA2 /* Nes_Fds_Apu.h in Headers */ = {isa = PBXBuildFile; fileRef = 83489CD32783C83200BDCEA2 /* Nes_Fds_Apu.h */; };
+		83489CD82783C98600BDCEA2 /* Nes_Vrc7_Apu.h in Headers */ = {isa = PBXBuildFile; fileRef = 83489CD62783C98600BDCEA2 /* Nes_Vrc7_Apu.h */; };
+		83489CD92783C98600BDCEA2 /* Nes_Vrc7_Apu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 83489CD72783C98600BDCEA2 /* Nes_Vrc7_Apu.cpp */; };
+		83489CE02783CAC100BDCEA2 /* gb_cpu_io.h in Headers */ = {isa = PBXBuildFile; fileRef = 83489CDA2783CAC000BDCEA2 /* gb_cpu_io.h */; };
+		8370B7AD17F615FE001A4D7A /* Spc_Filter.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 8370B70A17F615FE001A4D7A /* Spc_Filter.cpp */; };
+		8370B7AE17F615FE001A4D7A /* Spc_Filter.h in Headers */ = {isa = PBXBuildFile; fileRef = 8370B70B17F615FE001A4D7A /* Spc_Filter.h */; };
+		8370B7AF17F615FE001A4D7A /* Spc_Sfm.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 8370B70C17F615FE001A4D7A /* Spc_Sfm.cpp */; };
+		8370B7B017F615FE001A4D7A /* Spc_Sfm.h in Headers */ = {isa = PBXBuildFile; fileRef = 8370B70D17F615FE001A4D7A /* Spc_Sfm.h */; };
+		83BDCDD02E41A269003FC007 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 83BDCDC92E41A269003FC007 /* LICENSE */; };
+		83BDCDD12E41A269003FC007 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 83BDCDCD2E41A269003FC007 /* README.md */; };
+		83BDCDD22E41A269003FC007 /* emu2413_NESpatches.txt in Resources */ = {isa = PBXBuildFile; fileRef = 83BDCDC72E41A269003FC007 /* emu2413_NESpatches.txt */; };
+		83BDCDD32E41A269003FC007 /* panning.h in Headers */ = {isa = PBXBuildFile; fileRef = 83BDCDCB2E41A269003FC007 /* panning.h */; };
+		83BDCDD42E41A269003FC007 /* 2413tone.h in Headers */ = {isa = PBXBuildFile; fileRef = 83BDCDC42E41A269003FC007 /* 2413tone.h */; };
+		83BDCDD52E41A269003FC007 /* emutypes.h in Headers */ = {isa = PBXBuildFile; fileRef = 83BDCDC82E41A269003FC007 /* emutypes.h */; };
+		83BDCDD62E41A269003FC007 /* mamedef.h in Headers */ = {isa = PBXBuildFile; fileRef = 83BDCDCA2E41A269003FC007 /* mamedef.h */; };
+		83BDCDD72E41A269003FC007 /* emu2413.h in Headers */ = {isa = PBXBuildFile; fileRef = 83BDCDC52E41A269003FC007 /* emu2413.h */; };
+		83BDCDD82E41A269003FC007 /* vrc7tone.h in Headers */ = {isa = PBXBuildFile; fileRef = 83BDCDCE2E41A269003FC007 /* vrc7tone.h */; };
+		83BDCDD92E41A269003FC007 /* emu2413.c in Sources */ = {isa = PBXBuildFile; fileRef = 83BDCDC62E41A269003FC007 /* emu2413.c */; };
+		83BDCDDA2E41A269003FC007 /* panning.c in Sources */ = {isa = PBXBuildFile; fileRef = 83BDCDCC2E41A269003FC007 /* panning.c */; };
+		83FC5D5E181B47FB00B917E5 /* dsp.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 83FC5D3B181B47FB00B917E5 /* dsp.cpp */; };
+		83FC5D5F181B47FB00B917E5 /* dsp.hpp in Headers */ = {isa = PBXBuildFile; fileRef = 83FC5D3C181B47FB00B917E5 /* dsp.hpp */; };
+		83FC5D78181B47FB00B917E5 /* smp.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 83FC5D57181B47FB00B917E5 /* smp.cpp */; };
+		83FC5D79181B47FB00B917E5 /* smp.hpp in Headers */ = {isa = PBXBuildFile; fileRef = 83FC5D58181B47FB00B917E5 /* smp.hpp */; };
+		83FC5D99181B675900B917E5 /* SPC_DSP.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 83FC5D97181B675900B917E5 /* SPC_DSP.cpp */; };
+		83FC5D9A181B675900B917E5 /* SPC_DSP.h in Headers */ = {isa = PBXBuildFile; fileRef = 83FC5D98181B675900B917E5 /* SPC_DSP.h */; };
+		83FC5DAB181B8B1900B917E5 /* registers.hpp in Headers */ = {isa = PBXBuildFile; fileRef = 83FC5DA3181B8B1900B917E5 /* registers.hpp */; };
+		83FC5DAD181B8B1900B917E5 /* spc700.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 83FC5DA5181B8B1900B917E5 /* spc700.cpp */; };
+		83FC5DAE181B8B1900B917E5 /* spc700.hpp in Headers */ = {isa = PBXBuildFile; fileRef = 83FC5DA6181B8B1900B917E5 /* spc700.hpp */; };
+		8DC2EF530486A6940098B216 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 089C1666FE841158C02AAC07 /* InfoPlist.strings */; };
+		8DC2EF570486A6940098B216 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1058C7B1FEA5585E11CA2CBB /* Cocoa.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0867D69BFE84028FC02AAC07 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = /System/Library/Frameworks/Foundation.framework; sourceTree = "<absolute>"; };
+		0867D6A5FE840307C02AAC07 /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = /System/Library/Frameworks/AppKit.framework; sourceTree = "<absolute>"; };
+		1058C7B1FEA5585E11CA2CBB /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = /System/Library/Frameworks/Cocoa.framework; sourceTree = "<absolute>"; };
+		17C8F18B0CBED286008D969D /* Ay_Apu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Ay_Apu.cpp; path = gme/Ay_Apu.cpp; sourceTree = "<group>"; };
+		17C8F18C0CBED286008D969D /* Ay_Apu.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Ay_Apu.h; path = gme/Ay_Apu.h; sourceTree = "<group>"; };
+		17C8F18D0CBED286008D969D /* Ay_Cpu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Ay_Cpu.cpp; path = gme/Ay_Cpu.cpp; sourceTree = "<group>"; };
+		17C8F18F0CBED286008D969D /* Ay_Emu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Ay_Emu.cpp; path = gme/Ay_Emu.cpp; sourceTree = "<group>"; };
+		17C8F1900CBED286008D969D /* Ay_Emu.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Ay_Emu.h; path = gme/Ay_Emu.h; sourceTree = "<group>"; };
+		17C8F1910CBED286008D969D /* blargg_common.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = blargg_common.h; path = gme/blargg_common.h; sourceTree = "<group>"; };
+		17C8F1920CBED286008D969D /* blargg_config.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = blargg_config.h; path = gme/blargg_config.h; sourceTree = "<group>"; };
+		17C8F1930CBED286008D969D /* blargg_endian.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = blargg_endian.h; path = gme/blargg_endian.h; sourceTree = "<group>"; };
+		17C8F1940CBED286008D969D /* blargg_source.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = blargg_source.h; path = gme/blargg_source.h; sourceTree = "<group>"; };
+		17C8F1950CBED286008D969D /* Blip_Buffer.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Blip_Buffer.cpp; path = gme/Blip_Buffer.cpp; sourceTree = "<group>"; };
+		17C8F1960CBED286008D969D /* Blip_Buffer.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Blip_Buffer.h; path = gme/Blip_Buffer.h; sourceTree = "<group>"; };
+		17C8F1970CBED286008D969D /* Classic_Emu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Classic_Emu.cpp; path = gme/Classic_Emu.cpp; sourceTree = "<group>"; };
+		17C8F1980CBED286008D969D /* Classic_Emu.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Classic_Emu.h; path = gme/Classic_Emu.h; sourceTree = "<group>"; };
+		17C8F1990CBED286008D969D /* Data_Reader.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Data_Reader.cpp; path = gme/Data_Reader.cpp; sourceTree = "<group>"; };
+		17C8F19A0CBED286008D969D /* Data_Reader.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Data_Reader.h; path = gme/Data_Reader.h; sourceTree = "<group>"; };
+		17C8F19B0CBED286008D969D /* Dual_Resampler.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Dual_Resampler.cpp; path = gme/Dual_Resampler.cpp; sourceTree = "<group>"; };
+		17C8F19C0CBED286008D969D /* Dual_Resampler.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Dual_Resampler.h; path = gme/Dual_Resampler.h; sourceTree = "<group>"; };
+		17C8F19D0CBED286008D969D /* Effects_Buffer.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Effects_Buffer.cpp; path = gme/Effects_Buffer.cpp; sourceTree = "<group>"; };
+		17C8F19E0CBED286008D969D /* Effects_Buffer.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Effects_Buffer.h; path = gme/Effects_Buffer.h; sourceTree = "<group>"; };
+		17C8F19F0CBED286008D969D /* Fir_Resampler.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Fir_Resampler.cpp; path = gme/Fir_Resampler.cpp; sourceTree = "<group>"; };
+		17C8F1A00CBED286008D969D /* Fir_Resampler.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Fir_Resampler.h; path = gme/Fir_Resampler.h; sourceTree = "<group>"; };
+		17C8F1A10CBED286008D969D /* Gb_Apu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Gb_Apu.cpp; path = gme/Gb_Apu.cpp; sourceTree = "<group>"; };
+		17C8F1A20CBED286008D969D /* Gb_Apu.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Gb_Apu.h; path = gme/Gb_Apu.h; sourceTree = "<group>"; };
+		17C8F1A40CBED286008D969D /* Gb_Cpu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Gb_Cpu.cpp; path = gme/Gb_Cpu.cpp; sourceTree = "<group>"; };
+		17C8F1A50CBED286008D969D /* Gb_Cpu.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Gb_Cpu.h; path = gme/Gb_Cpu.h; sourceTree = "<group>"; };
+		17C8F1A60CBED286008D969D /* Gb_Oscs.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Gb_Oscs.cpp; path = gme/Gb_Oscs.cpp; sourceTree = "<group>"; };
+		17C8F1A70CBED286008D969D /* Gb_Oscs.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Gb_Oscs.h; path = gme/Gb_Oscs.h; sourceTree = "<group>"; };
+		17C8F1A80CBED286008D969D /* Gbs_Emu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Gbs_Emu.cpp; path = gme/Gbs_Emu.cpp; sourceTree = "<group>"; };
+		17C8F1A90CBED286008D969D /* Gbs_Emu.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Gbs_Emu.h; path = gme/Gbs_Emu.h; sourceTree = "<group>"; };
+		17C8F1AA0CBED286008D969D /* Gme_File.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Gme_File.cpp; path = gme/Gme_File.cpp; sourceTree = "<group>"; };
+		17C8F1AB0CBED286008D969D /* Gme_File.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Gme_File.h; path = gme/Gme_File.h; sourceTree = "<group>"; };
+		17C8F1AC0CBED286008D969D /* gme.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = gme.cpp; path = gme/gme.cpp; sourceTree = "<group>"; };
+		17C8F1AD0CBED286008D969D /* gme.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = gme.h; path = gme/gme.h; sourceTree = "<group>"; };
+		17C8F1B10CBED286008D969D /* Hes_Apu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Hes_Apu.cpp; path = gme/Hes_Apu.cpp; sourceTree = "<group>"; };
+		17C8F1B20CBED286008D969D /* Hes_Apu.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Hes_Apu.h; path = gme/Hes_Apu.h; sourceTree = "<group>"; };
+		17C8F1B40CBED286008D969D /* Hes_Cpu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Hes_Cpu.cpp; path = gme/Hes_Cpu.cpp; sourceTree = "<group>"; };
+		17C8F1B50CBED286008D969D /* Hes_Cpu.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Hes_Cpu.h; path = gme/Hes_Cpu.h; sourceTree = "<group>"; };
+		17C8F1B60CBED286008D969D /* Hes_Emu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Hes_Emu.cpp; path = gme/Hes_Emu.cpp; sourceTree = "<group>"; };
+		17C8F1B70CBED286008D969D /* Hes_Emu.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Hes_Emu.h; path = gme/Hes_Emu.h; sourceTree = "<group>"; };
+		17C8F1B80CBED286008D969D /* Kss_Cpu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Kss_Cpu.cpp; path = gme/Kss_Cpu.cpp; sourceTree = "<group>"; };
+		17C8F1BA0CBED286008D969D /* Kss_Emu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Kss_Emu.cpp; path = gme/Kss_Emu.cpp; sourceTree = "<group>"; };
+		17C8F1BB0CBED286008D969D /* Kss_Emu.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Kss_Emu.h; path = gme/Kss_Emu.h; sourceTree = "<group>"; };
+		17C8F1BC0CBED286008D969D /* Kss_Scc_Apu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Kss_Scc_Apu.cpp; path = gme/Kss_Scc_Apu.cpp; sourceTree = "<group>"; };
+		17C8F1BD0CBED286008D969D /* Kss_Scc_Apu.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Kss_Scc_Apu.h; path = gme/Kss_Scc_Apu.h; sourceTree = "<group>"; };
+		17C8F1BF0CBED286008D969D /* M3u_Playlist.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = M3u_Playlist.cpp; path = gme/M3u_Playlist.cpp; sourceTree = "<group>"; };
+		17C8F1C00CBED286008D969D /* M3u_Playlist.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = M3u_Playlist.h; path = gme/M3u_Playlist.h; sourceTree = "<group>"; };
+		17C8F1C10CBED286008D969D /* Multi_Buffer.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Multi_Buffer.cpp; path = gme/Multi_Buffer.cpp; sourceTree = "<group>"; };
+		17C8F1C20CBED286008D969D /* Multi_Buffer.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Multi_Buffer.h; path = gme/Multi_Buffer.h; sourceTree = "<group>"; };
+		17C8F1C30CBED286008D969D /* Music_Emu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Music_Emu.cpp; path = gme/Music_Emu.cpp; sourceTree = "<group>"; };
+		17C8F1C40CBED286008D969D /* Music_Emu.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Music_Emu.h; path = gme/Music_Emu.h; sourceTree = "<group>"; };
+		17C8F1C50CBED286008D969D /* Nes_Apu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Nes_Apu.cpp; path = gme/Nes_Apu.cpp; sourceTree = "<group>"; };
+		17C8F1C60CBED286008D969D /* Nes_Apu.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Nes_Apu.h; path = gme/Nes_Apu.h; sourceTree = "<group>"; };
+		17C8F1C80CBED286008D969D /* Nes_Cpu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Nes_Cpu.cpp; path = gme/Nes_Cpu.cpp; sourceTree = "<group>"; };
+		17C8F1C90CBED286008D969D /* Nes_Cpu.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Nes_Cpu.h; path = gme/Nes_Cpu.h; sourceTree = "<group>"; };
+		17C8F1CA0CBED286008D969D /* Nes_Fme7_Apu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Nes_Fme7_Apu.cpp; path = gme/Nes_Fme7_Apu.cpp; sourceTree = "<group>"; };
+		17C8F1CB0CBED286008D969D /* Nes_Fme7_Apu.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Nes_Fme7_Apu.h; path = gme/Nes_Fme7_Apu.h; sourceTree = "<group>"; };
+		17C8F1CC0CBED286008D969D /* Nes_Namco_Apu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Nes_Namco_Apu.cpp; path = gme/Nes_Namco_Apu.cpp; sourceTree = "<group>"; };
+		17C8F1CD0CBED286008D969D /* Nes_Namco_Apu.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Nes_Namco_Apu.h; path = gme/Nes_Namco_Apu.h; sourceTree = "<group>"; };
+		17C8F1CE0CBED286008D969D /* Nes_Oscs.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Nes_Oscs.cpp; path = gme/Nes_Oscs.cpp; sourceTree = "<group>"; };
+		17C8F1CF0CBED286008D969D /* Nes_Oscs.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Nes_Oscs.h; path = gme/Nes_Oscs.h; sourceTree = "<group>"; };
+		17C8F1D00CBED286008D969D /* Nes_Vrc6_Apu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Nes_Vrc6_Apu.cpp; path = gme/Nes_Vrc6_Apu.cpp; sourceTree = "<group>"; };
+		17C8F1D10CBED286008D969D /* Nes_Vrc6_Apu.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Nes_Vrc6_Apu.h; path = gme/Nes_Vrc6_Apu.h; sourceTree = "<group>"; };
+		17C8F1D20CBED286008D969D /* Nsf_Emu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Nsf_Emu.cpp; path = gme/Nsf_Emu.cpp; sourceTree = "<group>"; };
+		17C8F1D30CBED286008D969D /* Nsf_Emu.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Nsf_Emu.h; path = gme/Nsf_Emu.h; sourceTree = "<group>"; };
+		17C8F1D40CBED286008D969D /* Nsfe_Emu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Nsfe_Emu.cpp; path = gme/Nsfe_Emu.cpp; sourceTree = "<group>"; };
+		17C8F1D50CBED286008D969D /* Nsfe_Emu.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Nsfe_Emu.h; path = gme/Nsfe_Emu.h; sourceTree = "<group>"; };
+		17C8F1D60CBED286008D969D /* Sap_Apu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Sap_Apu.cpp; path = gme/Sap_Apu.cpp; sourceTree = "<group>"; };
+		17C8F1D70CBED286008D969D /* Sap_Apu.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Sap_Apu.h; path = gme/Sap_Apu.h; sourceTree = "<group>"; };
+		17C8F1D90CBED286008D969D /* Sap_Cpu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Sap_Cpu.cpp; path = gme/Sap_Cpu.cpp; sourceTree = "<group>"; };
+		17C8F1DB0CBED286008D969D /* Sap_Emu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Sap_Emu.cpp; path = gme/Sap_Emu.cpp; sourceTree = "<group>"; };
+		17C8F1DC0CBED286008D969D /* Sap_Emu.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Sap_Emu.h; path = gme/Sap_Emu.h; sourceTree = "<group>"; };
+		17C8F1DD0CBED286008D969D /* Sms_Apu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Sms_Apu.cpp; path = gme/Sms_Apu.cpp; sourceTree = "<group>"; };
+		17C8F1DE0CBED286008D969D /* Sms_Apu.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Sms_Apu.h; path = gme/Sms_Apu.h; sourceTree = "<group>"; };
+		17C8F1E60CBED286008D969D /* Spc_Emu.cpp */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = Spc_Emu.cpp; path = gme/Spc_Emu.cpp; sourceTree = "<group>"; };
+		17C8F1E70CBED286008D969D /* Spc_Emu.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = Spc_Emu.h; path = gme/Spc_Emu.h; sourceTree = "<group>"; };
+		833F68361CDBCAB200AFB9F0 /* es */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		83489CB12783015200BDCEA2 /* gme_types.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = gme_types.h; path = gme/gme_types.h; sourceTree = "<group>"; };
+		83489CB22783015300BDCEA2 /* nes_cpu_io.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = nes_cpu_io.h; path = gme/nes_cpu_io.h; sourceTree = "<group>"; };
+		83489CB32783015300BDCEA2 /* hes_cpu_io.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = hes_cpu_io.h; path = gme/hes_cpu_io.h; sourceTree = "<group>"; };
+		83489CB52783015300BDCEA2 /* Kss_Cpu.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = Kss_Cpu.h; path = gme/Kss_Cpu.h; sourceTree = "<group>"; };
+		83489CB62783015300BDCEA2 /* Ay_Cpu.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = Ay_Cpu.h; path = gme/Ay_Cpu.h; sourceTree = "<group>"; };
+		83489CB72783015300BDCEA2 /* Sms_Oscs.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = Sms_Oscs.h; path = gme/Sms_Oscs.h; sourceTree = "<group>"; };
+		83489CB82783015300BDCEA2 /* sap_cpu_io.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = sap_cpu_io.h; path = gme/sap_cpu_io.h; sourceTree = "<group>"; };
+		83489CBA2783015300BDCEA2 /* Sap_Cpu.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = Sap_Cpu.h; path = gme/Sap_Cpu.h; sourceTree = "<group>"; };
+		83489CC92783067500BDCEA2 /* Bml_Parser.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = Bml_Parser.h; path = gme/Bml_Parser.h; sourceTree = "<group>"; };
+		83489CCA2783067500BDCEA2 /* Bml_Parser.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Bml_Parser.cpp; path = gme/Bml_Parser.cpp; sourceTree = "<group>"; };
+		83489CCE2783BA4D00BDCEA2 /* libz.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libz.tbd; path = usr/lib/libz.tbd; sourceTree = SDKROOT; };
+		83489CD02783BF6D00BDCEA2 /* Nes_Mmc5_Apu.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = Nes_Mmc5_Apu.h; path = gme/Nes_Mmc5_Apu.h; sourceTree = "<group>"; };
+		83489CD22783C83200BDCEA2 /* Nes_Fds_Apu.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Nes_Fds_Apu.cpp; path = gme/Nes_Fds_Apu.cpp; sourceTree = "<group>"; };
+		83489CD32783C83200BDCEA2 /* Nes_Fds_Apu.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = Nes_Fds_Apu.h; path = gme/Nes_Fds_Apu.h; sourceTree = "<group>"; };
+		83489CD62783C98600BDCEA2 /* Nes_Vrc7_Apu.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = Nes_Vrc7_Apu.h; path = gme/Nes_Vrc7_Apu.h; sourceTree = SOURCE_ROOT; };
+		83489CD72783C98600BDCEA2 /* Nes_Vrc7_Apu.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Nes_Vrc7_Apu.cpp; path = gme/Nes_Vrc7_Apu.cpp; sourceTree = SOURCE_ROOT; };
+		83489CDA2783CAC000BDCEA2 /* gb_cpu_io.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = gb_cpu_io.h; path = gme/gb_cpu_io.h; sourceTree = "<group>"; };
+		835C889022CC1884001B4B3F /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		8370B70A17F615FE001A4D7A /* Spc_Filter.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Spc_Filter.cpp; path = gme/Spc_Filter.cpp; sourceTree = "<group>"; };
+		8370B70B17F615FE001A4D7A /* Spc_Filter.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = Spc_Filter.h; path = gme/Spc_Filter.h; sourceTree = "<group>"; };
+		8370B70C17F615FE001A4D7A /* Spc_Sfm.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Spc_Sfm.cpp; path = gme/Spc_Sfm.cpp; sourceTree = "<group>"; };
+		8370B70D17F615FE001A4D7A /* Spc_Sfm.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = Spc_Sfm.h; path = gme/Spc_Sfm.h; sourceTree = "<group>"; };
+		83747B7F2862D4DB0021245F /* Shared.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; path = Shared.xcconfig; sourceTree = "<group>"; };
+		83BDCDC42E41A269003FC007 /* 2413tone.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = 2413tone.h; sourceTree = "<group>"; };
+		83BDCDC52E41A269003FC007 /* emu2413.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = emu2413.h; sourceTree = "<group>"; };
+		83BDCDC62E41A269003FC007 /* emu2413.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = emu2413.c; sourceTree = "<group>"; };
+		83BDCDC72E41A269003FC007 /* emu2413_NESpatches.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = emu2413_NESpatches.txt; sourceTree = "<group>"; };
+		83BDCDC82E41A269003FC007 /* emutypes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = emutypes.h; sourceTree = "<group>"; };
+		83BDCDC92E41A269003FC007 /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		83BDCDCA2E41A269003FC007 /* mamedef.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = mamedef.h; sourceTree = "<group>"; };
+		83BDCDCB2E41A269003FC007 /* panning.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = panning.h; sourceTree = "<group>"; };
+		83BDCDCC2E41A269003FC007 /* panning.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = panning.c; sourceTree = "<group>"; };
+		83BDCDCD2E41A269003FC007 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		83BDCDCE2E41A269003FC007 /* vrc7tone.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = vrc7tone.h; sourceTree = "<group>"; };
+		83FC5D3B181B47FB00B917E5 /* dsp.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = dsp.cpp; sourceTree = "<group>"; };
+		83FC5D3C181B47FB00B917E5 /* dsp.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = dsp.hpp; sourceTree = "<group>"; };
+		83FC5D57181B47FB00B917E5 /* smp.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = smp.cpp; sourceTree = "<group>"; };
+		83FC5D58181B47FB00B917E5 /* smp.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; lineEnding = 0; path = smp.hpp; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.cpp; };
+		83FC5D95181B638C00B917E5 /* memory.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; lineEnding = 0; path = memory.cpp; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.cpp; };
+		83FC5D96181B638C00B917E5 /* timing.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = timing.cpp; sourceTree = "<group>"; };
+		83FC5D97181B675900B917E5 /* SPC_DSP.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = SPC_DSP.cpp; sourceTree = "<group>"; };
+		83FC5D98181B675900B917E5 /* SPC_DSP.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SPC_DSP.h; sourceTree = "<group>"; };
+		83FC5DA3181B8B1900B917E5 /* registers.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; lineEnding = 0; path = registers.hpp; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.cpp; };
+		83FC5DA5181B8B1900B917E5 /* spc700.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = spc700.cpp; sourceTree = "<group>"; };
+		83FC5DA6181B8B1900B917E5 /* spc700.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = spc700.hpp; sourceTree = "<group>"; };
+		83FC5DB1181B93DD00B917E5 /* algorithms.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = algorithms.cpp; sourceTree = "<group>"; };
+		83FC5DB3181B93DD00B917E5 /* instructions.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = instructions.cpp; sourceTree = "<group>"; };
+		83FC5DB4181B93DD00B917E5 /* memory.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = memory.hpp; sourceTree = "<group>"; };
+		8DC2EF5A0486A6940098B216 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		8DC2EF5B0486A6940098B216 /* GME.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = GME.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D2F7E79907B2D74100F64583 /* CoreData.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreData.framework; path = /System/Library/Frameworks/CoreData.framework; sourceTree = "<absolute>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8DC2EF560486A6940098B216 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83489CCF2783BA4D00BDCEA2 /* libz.tbd in Frameworks */,
+				8DC2EF570486A6940098B216 /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		034768DFFF38A50411DB9C8B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8DC2EF5B0486A6940098B216 /* GME.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0867D691FE84028FC02AAC07 /* GME */ = {
+			isa = PBXGroup;
+			children = (
+				83747B7E2862D4DB0021245F /* Xcode-config */,
+				17C8F1850CBED267008D969D /* Headers */,
+				17C8F1860CBED26C008D969D /* Source */,
+				089C1665FE841158C02AAC07 /* Resources */,
+				0867D69AFE84028FC02AAC07 /* External Frameworks and Libraries */,
+				034768DFFF38A50411DB9C8B /* Products */,
+				83489CCD2783BA4D00BDCEA2 /* Frameworks */,
+			);
+			name = GME;
+			sourceTree = "<group>";
+		};
+		0867D69AFE84028FC02AAC07 /* External Frameworks and Libraries */ = {
+			isa = PBXGroup;
+			children = (
+				1058C7B0FEA5585E11CA2CBB /* Linked Frameworks */,
+				1058C7B2FEA5585E11CA2CBB /* Other Frameworks */,
+			);
+			name = "External Frameworks and Libraries";
+			sourceTree = "<group>";
+		};
+		089C1665FE841158C02AAC07 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8DC2EF5A0486A6940098B216 /* Info.plist */,
+				089C1666FE841158C02AAC07 /* InfoPlist.strings */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		1058C7B0FEA5585E11CA2CBB /* Linked Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1058C7B1FEA5585E11CA2CBB /* Cocoa.framework */,
+			);
+			name = "Linked Frameworks";
+			sourceTree = "<group>";
+		};
+		1058C7B2FEA5585E11CA2CBB /* Other Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				0867D6A5FE840307C02AAC07 /* AppKit.framework */,
+				D2F7E79907B2D74100F64583 /* CoreData.framework */,
+				0867D69BFE84028FC02AAC07 /* Foundation.framework */,
+			);
+			name = "Other Frameworks";
+			sourceTree = "<group>";
+		};
+		17C8F1850CBED267008D969D /* Headers */ = {
+			isa = PBXGroup;
+			children = (
+				17C8F1AD0CBED286008D969D /* gme.h */,
+			);
+			name = Headers;
+			sourceTree = "<group>";
+		};
+		17C8F1860CBED26C008D969D /* Source */ = {
+			isa = PBXGroup;
+			children = (
+				83BDCDCF2E41A269003FC007 /* ext */,
+				83FC5D35181B47FB00B917E5 /* higan */,
+				17C8F18B0CBED286008D969D /* Ay_Apu.cpp */,
+				17C8F18C0CBED286008D969D /* Ay_Apu.h */,
+				17C8F18D0CBED286008D969D /* Ay_Cpu.cpp */,
+				83489CB62783015300BDCEA2 /* Ay_Cpu.h */,
+				17C8F18F0CBED286008D969D /* Ay_Emu.cpp */,
+				17C8F1900CBED286008D969D /* Ay_Emu.h */,
+				17C8F1910CBED286008D969D /* blargg_common.h */,
+				17C8F1920CBED286008D969D /* blargg_config.h */,
+				17C8F1930CBED286008D969D /* blargg_endian.h */,
+				17C8F1940CBED286008D969D /* blargg_source.h */,
+				17C8F1950CBED286008D969D /* Blip_Buffer.cpp */,
+				17C8F1960CBED286008D969D /* Blip_Buffer.h */,
+				83489CCA2783067500BDCEA2 /* Bml_Parser.cpp */,
+				83489CC92783067500BDCEA2 /* Bml_Parser.h */,
+				17C8F1970CBED286008D969D /* Classic_Emu.cpp */,
+				17C8F1980CBED286008D969D /* Classic_Emu.h */,
+				17C8F1990CBED286008D969D /* Data_Reader.cpp */,
+				17C8F19A0CBED286008D969D /* Data_Reader.h */,
+				17C8F19B0CBED286008D969D /* Dual_Resampler.cpp */,
+				17C8F19C0CBED286008D969D /* Dual_Resampler.h */,
+				17C8F19D0CBED286008D969D /* Effects_Buffer.cpp */,
+				17C8F19E0CBED286008D969D /* Effects_Buffer.h */,
+				17C8F19F0CBED286008D969D /* Fir_Resampler.cpp */,
+				17C8F1A00CBED286008D969D /* Fir_Resampler.h */,
+				17C8F1A10CBED286008D969D /* Gb_Apu.cpp */,
+				17C8F1A20CBED286008D969D /* Gb_Apu.h */,
+				83489CDA2783CAC000BDCEA2 /* gb_cpu_io.h */,
+				17C8F1A40CBED286008D969D /* Gb_Cpu.cpp */,
+				17C8F1A50CBED286008D969D /* Gb_Cpu.h */,
+				17C8F1A60CBED286008D969D /* Gb_Oscs.cpp */,
+				17C8F1A70CBED286008D969D /* Gb_Oscs.h */,
+				17C8F1A80CBED286008D969D /* Gbs_Emu.cpp */,
+				17C8F1A90CBED286008D969D /* Gbs_Emu.h */,
+				17C8F1AA0CBED286008D969D /* Gme_File.cpp */,
+				17C8F1AB0CBED286008D969D /* Gme_File.h */,
+				83489CB12783015200BDCEA2 /* gme_types.h */,
+				17C8F1AC0CBED286008D969D /* gme.cpp */,
+				17C8F1B10CBED286008D969D /* Hes_Apu.cpp */,
+				17C8F1B20CBED286008D969D /* Hes_Apu.h */,
+				83489CB32783015300BDCEA2 /* hes_cpu_io.h */,
+				17C8F1B40CBED286008D969D /* Hes_Cpu.cpp */,
+				17C8F1B50CBED286008D969D /* Hes_Cpu.h */,
+				17C8F1B60CBED286008D969D /* Hes_Emu.cpp */,
+				17C8F1B70CBED286008D969D /* Hes_Emu.h */,
+				17C8F1B80CBED286008D969D /* Kss_Cpu.cpp */,
+				83489CB52783015300BDCEA2 /* Kss_Cpu.h */,
+				17C8F1BA0CBED286008D969D /* Kss_Emu.cpp */,
+				17C8F1BB0CBED286008D969D /* Kss_Emu.h */,
+				17C8F1BC0CBED286008D969D /* Kss_Scc_Apu.cpp */,
+				17C8F1BD0CBED286008D969D /* Kss_Scc_Apu.h */,
+				17C8F1BF0CBED286008D969D /* M3u_Playlist.cpp */,
+				17C8F1C00CBED286008D969D /* M3u_Playlist.h */,
+				17C8F1C10CBED286008D969D /* Multi_Buffer.cpp */,
+				17C8F1C20CBED286008D969D /* Multi_Buffer.h */,
+				17C8F1C30CBED286008D969D /* Music_Emu.cpp */,
+				17C8F1C40CBED286008D969D /* Music_Emu.h */,
+				17C8F1C50CBED286008D969D /* Nes_Apu.cpp */,
+				17C8F1C60CBED286008D969D /* Nes_Apu.h */,
+				83489CB22783015300BDCEA2 /* nes_cpu_io.h */,
+				17C8F1C80CBED286008D969D /* Nes_Cpu.cpp */,
+				17C8F1C90CBED286008D969D /* Nes_Cpu.h */,
+				83489CD22783C83200BDCEA2 /* Nes_Fds_Apu.cpp */,
+				83489CD32783C83200BDCEA2 /* Nes_Fds_Apu.h */,
+				17C8F1CA0CBED286008D969D /* Nes_Fme7_Apu.cpp */,
+				17C8F1CB0CBED286008D969D /* Nes_Fme7_Apu.h */,
+				83489CD02783BF6D00BDCEA2 /* Nes_Mmc5_Apu.h */,
+				17C8F1CC0CBED286008D969D /* Nes_Namco_Apu.cpp */,
+				17C8F1CD0CBED286008D969D /* Nes_Namco_Apu.h */,
+				17C8F1CE0CBED286008D969D /* Nes_Oscs.cpp */,
+				17C8F1CF0CBED286008D969D /* Nes_Oscs.h */,
+				17C8F1D00CBED286008D969D /* Nes_Vrc6_Apu.cpp */,
+				17C8F1D10CBED286008D969D /* Nes_Vrc6_Apu.h */,
+				83489CD72783C98600BDCEA2 /* Nes_Vrc7_Apu.cpp */,
+				83489CD62783C98600BDCEA2 /* Nes_Vrc7_Apu.h */,
+				17C8F1D20CBED286008D969D /* Nsf_Emu.cpp */,
+				17C8F1D30CBED286008D969D /* Nsf_Emu.h */,
+				17C8F1D40CBED286008D969D /* Nsfe_Emu.cpp */,
+				17C8F1D50CBED286008D969D /* Nsfe_Emu.h */,
+				17C8F1D60CBED286008D969D /* Sap_Apu.cpp */,
+				17C8F1D70CBED286008D969D /* Sap_Apu.h */,
+				83489CB82783015300BDCEA2 /* sap_cpu_io.h */,
+				17C8F1D90CBED286008D969D /* Sap_Cpu.cpp */,
+				83489CBA2783015300BDCEA2 /* Sap_Cpu.h */,
+				17C8F1DB0CBED286008D969D /* Sap_Emu.cpp */,
+				17C8F1DC0CBED286008D969D /* Sap_Emu.h */,
+				17C8F1DD0CBED286008D969D /* Sms_Apu.cpp */,
+				17C8F1DE0CBED286008D969D /* Sms_Apu.h */,
+				83489CB72783015300BDCEA2 /* Sms_Oscs.h */,
+				17C8F1E60CBED286008D969D /* Spc_Emu.cpp */,
+				17C8F1E70CBED286008D969D /* Spc_Emu.h */,
+				8370B70A17F615FE001A4D7A /* Spc_Filter.cpp */,
+				8370B70B17F615FE001A4D7A /* Spc_Filter.h */,
+				8370B70C17F615FE001A4D7A /* Spc_Sfm.cpp */,
+				8370B70D17F615FE001A4D7A /* Spc_Sfm.h */,
+			);
+			name = Source;
+			sourceTree = "<group>";
+		};
+		83489CCD2783BA4D00BDCEA2 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				83489CCE2783BA4D00BDCEA2 /* libz.tbd */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		83747B7E2862D4DB0021245F /* Xcode-config */ = {
+			isa = PBXGroup;
+			children = (
+				83747B7F2862D4DB0021245F /* Shared.xcconfig */,
+			);
+			name = "Xcode-config";
+			path = "../../Xcode-config";
+			sourceTree = "<group>";
+		};
+		83BDCDCF2E41A269003FC007 /* ext */ = {
+			isa = PBXGroup;
+			children = (
+				83BDCDC42E41A269003FC007 /* 2413tone.h */,
+				83BDCDC52E41A269003FC007 /* emu2413.h */,
+				83BDCDC62E41A269003FC007 /* emu2413.c */,
+				83BDCDC72E41A269003FC007 /* emu2413_NESpatches.txt */,
+				83BDCDC82E41A269003FC007 /* emutypes.h */,
+				83BDCDC92E41A269003FC007 /* LICENSE */,
+				83BDCDCA2E41A269003FC007 /* mamedef.h */,
+				83BDCDCB2E41A269003FC007 /* panning.h */,
+				83BDCDCC2E41A269003FC007 /* panning.c */,
+				83BDCDCD2E41A269003FC007 /* README.md */,
+				83BDCDCE2E41A269003FC007 /* vrc7tone.h */,
+			);
+			name = ext;
+			path = gme/ext;
+			sourceTree = "<group>";
+		};
+		83FC5D35181B47FB00B917E5 /* higan */ = {
+			isa = PBXGroup;
+			children = (
+				83FC5D9D181B8B1900B917E5 /* processor */,
+				83FC5D36181B47FB00B917E5 /* dsp */,
+				83FC5D40181B47FB00B917E5 /* smp */,
+			);
+			path = higan;
+			sourceTree = "<group>";
+		};
+		83FC5D36181B47FB00B917E5 /* dsp */ = {
+			isa = PBXGroup;
+			children = (
+				83FC5D97181B675900B917E5 /* SPC_DSP.cpp */,
+				83FC5D98181B675900B917E5 /* SPC_DSP.h */,
+				83FC5D3B181B47FB00B917E5 /* dsp.cpp */,
+				83FC5D3C181B47FB00B917E5 /* dsp.hpp */,
+			);
+			path = dsp;
+			sourceTree = "<group>";
+		};
+		83FC5D40181B47FB00B917E5 /* smp */ = {
+			isa = PBXGroup;
+			children = (
+				83FC5D95181B638C00B917E5 /* memory.cpp */,
+				83FC5D96181B638C00B917E5 /* timing.cpp */,
+				83FC5D57181B47FB00B917E5 /* smp.cpp */,
+				83FC5D58181B47FB00B917E5 /* smp.hpp */,
+			);
+			path = smp;
+			sourceTree = "<group>";
+		};
+		83FC5D9D181B8B1900B917E5 /* processor */ = {
+			isa = PBXGroup;
+			children = (
+				83FC5D9E181B8B1900B917E5 /* spc700 */,
+			);
+			path = processor;
+			sourceTree = "<group>";
+		};
+		83FC5D9E181B8B1900B917E5 /* spc700 */ = {
+			isa = PBXGroup;
+			children = (
+				83FC5DB1181B93DD00B917E5 /* algorithms.cpp */,
+				83FC5DB3181B93DD00B917E5 /* instructions.cpp */,
+				83FC5DB4181B93DD00B917E5 /* memory.hpp */,
+				83FC5DA3181B8B1900B917E5 /* registers.hpp */,
+				83FC5DA5181B8B1900B917E5 /* spc700.cpp */,
+				83FC5DA6181B8B1900B917E5 /* spc700.hpp */,
+			);
+			path = spc700;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		8DC2EF500486A6940098B216 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83489CBB2783015300BDCEA2 /* gme_types.h in Headers */,
+				17C8F1FD0CBED286008D969D /* blargg_source.h in Headers */,
+				17C8F1FB0CBED286008D969D /* blargg_config.h in Headers */,
+				17C8F1FA0CBED286008D969D /* blargg_common.h in Headers */,
+				17C8F1FC0CBED286008D969D /* blargg_endian.h in Headers */,
+				8370B7B017F615FE001A4D7A /* Spc_Sfm.h in Headers */,
+				17C8F1F50CBED286008D969D /* Ay_Apu.h in Headers */,
+				17C8F1F90CBED286008D969D /* Ay_Emu.h in Headers */,
+				83489CCB2783067500BDCEA2 /* Bml_Parser.h in Headers */,
+				83FC5D5F181B47FB00B917E5 /* dsp.hpp in Headers */,
+				83FC5D79181B47FB00B917E5 /* smp.hpp in Headers */,
+				17C8F1FF0CBED286008D969D /* Blip_Buffer.h in Headers */,
+				17C8F2010CBED286008D969D /* Classic_Emu.h in Headers */,
+				17C8F2030CBED286008D969D /* Data_Reader.h in Headers */,
+				83BDCDD32E41A269003FC007 /* panning.h in Headers */,
+				83BDCDD42E41A269003FC007 /* 2413tone.h in Headers */,
+				83BDCDD52E41A269003FC007 /* emutypes.h in Headers */,
+				83BDCDD62E41A269003FC007 /* mamedef.h in Headers */,
+				83BDCDD72E41A269003FC007 /* emu2413.h in Headers */,
+				83BDCDD82E41A269003FC007 /* vrc7tone.h in Headers */,
+				17C8F2050CBED286008D969D /* Dual_Resampler.h in Headers */,
+				17C8F2070CBED286008D969D /* Effects_Buffer.h in Headers */,
+				17C8F2090CBED286008D969D /* Fir_Resampler.h in Headers */,
+				83489CD82783C98600BDCEA2 /* Nes_Vrc7_Apu.h in Headers */,
+				83FC5DAE181B8B1900B917E5 /* spc700.hpp in Headers */,
+				17C8F20B0CBED286008D969D /* Gb_Apu.h in Headers */,
+				83FC5DAB181B8B1900B917E5 /* registers.hpp in Headers */,
+				17C8F20E0CBED286008D969D /* Gb_Cpu.h in Headers */,
+				83489CC22783015300BDCEA2 /* sap_cpu_io.h in Headers */,
+				83489CBD2783015300BDCEA2 /* hes_cpu_io.h in Headers */,
+				17C8F2100CBED286008D969D /* Gb_Oscs.h in Headers */,
+				17C8F2120CBED286008D969D /* Gbs_Emu.h in Headers */,
+				83489CE02783CAC100BDCEA2 /* gb_cpu_io.h in Headers */,
+				83489CD12783BF6D00BDCEA2 /* Nes_Mmc5_Apu.h in Headers */,
+				83489CC02783015300BDCEA2 /* Ay_Cpu.h in Headers */,
+				83FC5D9A181B675900B917E5 /* SPC_DSP.h in Headers */,
+				17C8F2140CBED286008D969D /* Gme_File.h in Headers */,
+				83489CBC2783015300BDCEA2 /* nes_cpu_io.h in Headers */,
+				83489CBF2783015300BDCEA2 /* Kss_Cpu.h in Headers */,
+				17C8F2160CBED286008D969D /* gme.h in Headers */,
+				17C8F21B0CBED286008D969D /* Hes_Apu.h in Headers */,
+				17C8F21E0CBED286008D969D /* Hes_Cpu.h in Headers */,
+				83489CC42783015300BDCEA2 /* Sap_Cpu.h in Headers */,
+				17C8F2200CBED286008D969D /* Hes_Emu.h in Headers */,
+				17C8F2240CBED286008D969D /* Kss_Emu.h in Headers */,
+				17C8F2260CBED286008D969D /* Kss_Scc_Apu.h in Headers */,
+				17C8F2290CBED286008D969D /* M3u_Playlist.h in Headers */,
+				17C8F22B0CBED286008D969D /* Multi_Buffer.h in Headers */,
+				17C8F22D0CBED286008D969D /* Music_Emu.h in Headers */,
+				17C8F22F0CBED286008D969D /* Nes_Apu.h in Headers */,
+				17C8F2320CBED286008D969D /* Nes_Cpu.h in Headers */,
+				17C8F2340CBED286008D969D /* Nes_Fme7_Apu.h in Headers */,
+				17C8F2360CBED286008D969D /* Nes_Namco_Apu.h in Headers */,
+				17C8F2380CBED286008D969D /* Nes_Oscs.h in Headers */,
+				17C8F23A0CBED286008D969D /* Nes_Vrc6_Apu.h in Headers */,
+				17C8F23C0CBED286008D969D /* Nsf_Emu.h in Headers */,
+				17C8F23E0CBED286008D969D /* Nsfe_Emu.h in Headers */,
+				17C8F2400CBED286008D969D /* Sap_Apu.h in Headers */,
+				83489CD52783C83200BDCEA2 /* Nes_Fds_Apu.h in Headers */,
+				17C8F2450CBED286008D969D /* Sap_Emu.h in Headers */,
+				17C8F2470CBED286008D969D /* Sms_Apu.h in Headers */,
+				8370B7AE17F615FE001A4D7A /* Spc_Filter.h in Headers */,
+				17C8F2500CBED286008D969D /* Spc_Emu.h in Headers */,
+				83489CC12783015300BDCEA2 /* Sms_Oscs.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		8DC2EF4F0486A6940098B216 /* GME Framework */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1DEB91AD08733DA50010E9CD /* Build configuration list for PBXNativeTarget "GME Framework" */;
+			buildPhases = (
+				8DC2EF500486A6940098B216 /* Headers */,
+				8DC2EF520486A6940098B216 /* Resources */,
+				8DC2EF540486A6940098B216 /* Sources */,
+				8DC2EF560486A6940098B216 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "GME Framework";
+			productInstallPath = "$(HOME)/Library/Frameworks";
+			productName = GME;
+			productReference = 8DC2EF5B0486A6940098B216 /* GME.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0867D690FE84028FC02AAC07 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2600;
+			};
+			buildConfigurationList = 1DEB91B108733DA50010E9CD /* Build configuration list for PBXProject "GME" */;
+			compatibilityVersion = "Xcode 12.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				en,
+				es,
+				Base,
+				pl,
+				tr,
+			);
+			mainGroup = 0867D691FE84028FC02AAC07 /* GME */;
+			productRefGroup = 034768DFFF38A50411DB9C8B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8DC2EF4F0486A6940098B216 /* GME Framework */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8DC2EF520486A6940098B216 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83BDCDD02E41A269003FC007 /* LICENSE in Resources */,
+				83BDCDD12E41A269003FC007 /* README.md in Resources */,
+				83BDCDD22E41A269003FC007 /* emu2413_NESpatches.txt in Resources */,
+				8DC2EF530486A6940098B216 /* InfoPlist.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8DC2EF540486A6940098B216 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				17C8F1F40CBED286008D969D /* Ay_Apu.cpp in Sources */,
+				17C8F1F60CBED286008D969D /* Ay_Cpu.cpp in Sources */,
+				17C8F1F80CBED286008D969D /* Ay_Emu.cpp in Sources */,
+				17C8F1FE0CBED286008D969D /* Blip_Buffer.cpp in Sources */,
+				17C8F2000CBED286008D969D /* Classic_Emu.cpp in Sources */,
+				8370B7AF17F615FE001A4D7A /* Spc_Sfm.cpp in Sources */,
+				17C8F2020CBED286008D969D /* Data_Reader.cpp in Sources */,
+				83FC5D78181B47FB00B917E5 /* smp.cpp in Sources */,
+				17C8F2040CBED286008D969D /* Dual_Resampler.cpp in Sources */,
+				17C8F2060CBED286008D969D /* Effects_Buffer.cpp in Sources */,
+				17C8F2080CBED286008D969D /* Fir_Resampler.cpp in Sources */,
+				83BDCDD92E41A269003FC007 /* emu2413.c in Sources */,
+				83BDCDDA2E41A269003FC007 /* panning.c in Sources */,
+				17C8F20A0CBED286008D969D /* Gb_Apu.cpp in Sources */,
+				17C8F20D0CBED286008D969D /* Gb_Cpu.cpp in Sources */,
+				17C8F20F0CBED286008D969D /* Gb_Oscs.cpp in Sources */,
+				17C8F2110CBED286008D969D /* Gbs_Emu.cpp in Sources */,
+				83489CD92783C98600BDCEA2 /* Nes_Vrc7_Apu.cpp in Sources */,
+				17C8F2130CBED286008D969D /* Gme_File.cpp in Sources */,
+				17C8F2150CBED286008D969D /* gme.cpp in Sources */,
+				17C8F21A0CBED286008D969D /* Hes_Apu.cpp in Sources */,
+				17C8F21D0CBED286008D969D /* Hes_Cpu.cpp in Sources */,
+				17C8F21F0CBED286008D969D /* Hes_Emu.cpp in Sources */,
+				83FC5D5E181B47FB00B917E5 /* dsp.cpp in Sources */,
+				17C8F2210CBED286008D969D /* Kss_Cpu.cpp in Sources */,
+				83489CCC2783067500BDCEA2 /* Bml_Parser.cpp in Sources */,
+				17C8F2230CBED286008D969D /* Kss_Emu.cpp in Sources */,
+				17C8F2250CBED286008D969D /* Kss_Scc_Apu.cpp in Sources */,
+				17C8F2280CBED286008D969D /* M3u_Playlist.cpp in Sources */,
+				17C8F22A0CBED286008D969D /* Multi_Buffer.cpp in Sources */,
+				17C8F22C0CBED286008D969D /* Music_Emu.cpp in Sources */,
+				83FC5D99181B675900B917E5 /* SPC_DSP.cpp in Sources */,
+				17C8F22E0CBED286008D969D /* Nes_Apu.cpp in Sources */,
+				17C8F2310CBED286008D969D /* Nes_Cpu.cpp in Sources */,
+				17C8F2330CBED286008D969D /* Nes_Fme7_Apu.cpp in Sources */,
+				83489CD42783C83200BDCEA2 /* Nes_Fds_Apu.cpp in Sources */,
+				17C8F2350CBED286008D969D /* Nes_Namco_Apu.cpp in Sources */,
+				17C8F2370CBED286008D969D /* Nes_Oscs.cpp in Sources */,
+				17C8F2390CBED286008D969D /* Nes_Vrc6_Apu.cpp in Sources */,
+				17C8F23B0CBED286008D969D /* Nsf_Emu.cpp in Sources */,
+				83FC5DAD181B8B1900B917E5 /* spc700.cpp in Sources */,
+				17C8F23D0CBED286008D969D /* Nsfe_Emu.cpp in Sources */,
+				17C8F23F0CBED286008D969D /* Sap_Apu.cpp in Sources */,
+				17C8F2420CBED286008D969D /* Sap_Cpu.cpp in Sources */,
+				17C8F2440CBED286008D969D /* Sap_Emu.cpp in Sources */,
+				17C8F2460CBED286008D969D /* Sms_Apu.cpp in Sources */,
+				8370B7AD17F615FE001A4D7A /* Spc_Filter.cpp in Sources */,
+				17C8F24F0CBED286008D969D /* Spc_Emu.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		089C1666FE841158C02AAC07 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				833F68361CDBCAB200AFB9F0 /* es */,
+				835C889022CC1884001B4B3F /* en */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		1DEB91AE08733DA50010E9CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CODE_SIGN_IDENTITY = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				FRAMEWORK_VERSION = A;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_MODEL_TUNING = G5;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "";
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					HAVE_STDINT_H,
+					"DEBUG=1",
+					"VGM_YM2612_NUKED=1",
+					"BLARGG_LITTLE_ENDIAN=1",
+				);
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "@rpath";
+				PRECOMPS_INCLUDE_HEADERS_FROM_BUILT_PRODUCTS_DIR = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = org.cogx.lib.gme;
+				PRODUCT_NAME = GME;
+				SDKROOT = macosx;
+				SHARED_PRECOMPS_DIR = "";
+				SKIP_INSTALL = YES;
+				SYMROOT = ../../build;
+				WRAPPER_EXTENSION = framework;
+				ZERO_LINK = YES;
+			};
+			name = Debug;
+		};
+		1DEB91AF08733DA50010E9CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CODE_SIGN_IDENTITY = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				FRAMEWORK_VERSION = A;
+				GCC_MODEL_TUNING = G5;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "";
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					HAVE_STDINT_H,
+					NDEBUG,
+					"VGM_YM2612_NUKED=1",
+					"BLARGG_LITTLE_ENDIAN=1",
+				);
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "@rpath";
+				PRECOMPS_INCLUDE_HEADERS_FROM_BUILT_PRODUCTS_DIR = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = org.cogx.lib.gme;
+				PRODUCT_NAME = GME;
+				SDKROOT = macosx;
+				SHARED_PRECOMPS_DIR = "";
+				SKIP_INSTALL = YES;
+				SYMROOT = ../../build;
+				WRAPPER_EXTENSION = framework;
+			};
+			name = Release;
+		};
+		1DEB91B208733DA50010E9CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 83747B7F2862D4DB0021245F /* Shared.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = "DEBUG=1";
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_INHIBIT_ALL_WARNINGS = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.13;
+				OBJROOT = ../../build;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CFLAGS = "-Wframe-larger-than=4000";
+				OTHER_CPLUSPLUSFLAGS = "-Wframe-larger-than=16000";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SYMROOT = ../../build;
+			};
+			name = Debug;
+		};
+		1DEB91B308733DA50010E9CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 83747B7F2862D4DB0021245F /* Shared.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_INHIBIT_ALL_WARNINGS = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.13;
+				OBJROOT = ../../build;
+				OTHER_CFLAGS = "-Wframe-larger-than=4000";
+				OTHER_CPLUSPLUSFLAGS = "-Wframe-larger-than=16000";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SYMROOT = ../../build;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1DEB91AD08733DA50010E9CD /* Build configuration list for PBXNativeTarget "GME Framework" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DEB91AE08733DA50010E9CD /* Debug */,
+				1DEB91AF08733DA50010E9CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1DEB91B108733DA50010E9CD /* Build configuration list for PBXProject "GME" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DEB91B208733DA50010E9CD /* Debug */,
+				1DEB91B308733DA50010E9CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0867D690FE84028FC02AAC07 /* Project object */;
+}
